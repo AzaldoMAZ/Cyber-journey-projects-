@@ -12,7 +12,7 @@ Hands-on projects from early in my cybersecurity training, each covering a diffe
 
 ```bash
 cd SSH-honeypot/advanced-ssh-honeypot
-pip install paramiko colorama
+pip install paramiko colorama requests   # requests enables attacker geolocation
 python honeypot.py
 ```
 
