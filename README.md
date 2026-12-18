@@ -12,7 +12,7 @@ Hands-on projects from early in my cybersecurity training, each covering a diffe
 
 ```bash
 cd SSH-honeypot/advanced-ssh-honeypot
-pip install paramiko colorama requests
+pip install paramiko colorama
 python honeypot.py
 ```
 
